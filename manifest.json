@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.mivor7.menugrid",
+  "name": "Arch menu",
+  "version": "1.0.0",
+  "author": "m",
+  "license": "MIT",
+  "description": "System menu and Apps view, macOS Tahoe style",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "MenuGrid.qml"
+  }
+}
